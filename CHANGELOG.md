@@ -1,5 +1,13 @@
 # Lagoon Web — Changelog
 
+## [2026-12-05] — /me reads explicit profile columns
+
+- **`getMe()`** selected `*` from `user_profiles`. It now asks for
+  `display_name, full_name, major_code`, all `/me` shows. This was the last
+  thing blocking iOS migration 107, which stops signed-in users reading each
+  other's phone numbers, housing and payout fields; with `*`, `/me` would
+  have failed once 107 is applied. **Deploy this before 107.**
+
 ## [2026-11-26] — Search and AI-answer visibility (`SEO_AI_PLAN.md`)
 
 - **`SEO_AI_PLAN.md`** audits robots, sitemaps, canonicals, metadata,
