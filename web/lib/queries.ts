@@ -88,7 +88,9 @@ export async function getMe() {
   const { data: { user } } = await sb.auth.getUser();
   if (!user) return null;
   const [{ data: profile }, { data: stats }, { data: badges }, { data: weekXp }] = await Promise.all([
-    sb.from("user_profiles").select("*").eq("id", user.id).single(),
+    // Explicit columns only: signed-in users can't read private profile
+    // fields (phone, housing, payout; iOS migration 107), so "*" would fail.
+    sb.from("user_profiles").select("display_name, full_name, major_code").eq("id", user.id).single(),
     sb.from("user_gamification_profiles").select("*").eq("user_id", user.id).maybeSingle(),
     sb.from("user_badges")
       .select("badge_id, earned_at, badge_catalog(*)")
