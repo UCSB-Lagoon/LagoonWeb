@@ -47,6 +47,8 @@ export default function PrivacyPage() {
         <ul>
           <li><strong>Your schedule</strong> is stored on your phone and synced to your account so friends can see shared classes and free time.</li>
           <li><strong>Friends, study groups and messages</strong> are seen by the people in them.</li>
+          <li><strong>A profile photo</strong> (optional) is shown with your name.</li>
+          <li><strong>Your location</strong>, only if you turn on sharing in the live map. It&apos;s off until you do, sent only while Lagoon is open, and rounded to about 25 meters. Friends see you by name; other signed-in students see a pin with no name. We keep only your latest spot, never a history, and it&apos;s deleted when you turn sharing off, or within a day if you just stop using the app. Walking times come from Apple Maps; Lagoon&apos;s servers never see the location used for them.</li>
           <li><strong>Your phone number</strong> (optional) is never shown to anyone. It lets friends who already have your number find you on Lagoon.</li>
           <li><strong>Your contacts</strong>, if you let Lagoon check them: the phone numbers and email addresses in them are compared with Lagoon accounts to show you who&apos;s here. Lagoon never stores your contacts, and their names never leave your phone. Invites you text go through Messages.</li>
           <li><strong>Chapters.</strong> The chapter you say you&apos;re in is shown only to your friends, and you can hide it from them too. Everyone else sees a member count from five members; that count is public on the <Link href="/cup">Chapter Cup</Link>. Officers see the name and year of people who RSVP to their events.</li>
