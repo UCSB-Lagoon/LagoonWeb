@@ -37,6 +37,10 @@ const config: NextConfig = {
       headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
     }));
   },
+  // The dining menu guide is the index of the /dining/{hall} pages.
+  async redirects() {
+    return [{ source: "/dining", destination: "/ucsb-dining-menu", permanent: false }];
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "*.supabase.co" },

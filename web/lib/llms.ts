@@ -2,6 +2,7 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getGuideIndex } from "@/lib/guide-index";
+import { DINING_HALLS } from "@/lib/dining";
 import { MIGRATED_GUIDE_SLUGS } from "@/lib/marketing-slugs";
 import { getCourseDataInfo, getCourseIndex, getCoverageSpan } from "@/lib/courses";
 
@@ -91,6 +92,7 @@ export async function buildLlmsTxt() {
     "## Free on the web",
     "",
     `- ${courseLine}`,
+    `- UCSB dining menus and meal hours for today and tomorrow, from UCSB Campus Dining: ${DINING_HALLS.map(h => mdLink(h.name, `/dining/${h.slug}`)).join(", ")}.`,
     `- ${mdLink("Student guides", "/guides")}: answers to everyday UCSB questions, listed below.`,
     `- ${mdLink("About Lagoon", "/company")}: who builds it and why.`,
     `- ${mdLink("Privacy", "/privacy")}: what the app collects and what it doesn't.`,
