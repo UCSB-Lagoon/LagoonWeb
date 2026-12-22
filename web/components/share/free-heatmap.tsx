@@ -1,4 +1,4 @@
-import { DAY_CODES, dayName, type FreeGroup } from "@/lib/share";
+import { DAY_CODES, dayName, type FreeGroup } from "@/lib/share-format";
 
 /** Mon–Fri × 8 AM–8 PM, one row per 15 minutes, teal by how many are free. */
 export function FreeHeatmap({ group }: { group: FreeGroup }) {

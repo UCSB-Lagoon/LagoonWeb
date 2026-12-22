@@ -1,4 +1,4 @@
-import { DAY_CODES, dayName, clock, type SharedWeekBlock } from "@/lib/share";
+import { DAY_CODES, dayName, clock, type SharedWeekBlock } from "@/lib/share-format";
 
 /** The app stores one of four hexes per block; map it onto the matching token. */
 function courseFill(hex: string): string {
