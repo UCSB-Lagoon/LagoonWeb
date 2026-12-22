@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-083B35LV0G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-083B35LV0G');
+  </script>
+
+
+  <title>Daily Dining Menu for UCSB Dining Commons - UCSB Campus Dining</title>
+  <style>
+  html {
+    display: none;
+  }
+</style>
+
+<script>
+  if (self === top) {
+    document.documentElement.style.display = 'block';
+  } else {
+    top.location = self.location;
+  }
+</script>
+
+  <!-- HDAE Font -->
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Cabin:700">
+  
+    <!-- UCSB Font -->
+    <link rel="stylesheet"
+          href="https://webfonts.brand.ucsb.edu/webfont.min.css">
+  
+  
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+<meta name="x-stylesheet-fallback-test" content="" class="sr-only" /><script>!function(a,b,c,d){var e,f=document,g=f.getElementsByTagName("SCRIPT"),h=g[g.length-1].previousElementSibling,i=f.defaultView&&f.defaultView.getComputedStyle?f.defaultView.getComputedStyle(h):h.currentStyle;if(i&&i[a]!==b)for(e=0;e<c.length;e++)f.write('<link href="'+c[e]+'" '+d+"/>")}("position","absolute",["/css/bootstrap.min.css"], "rel=\u0022stylesheet\u0022 ");</script>
+
+
+  <link rel="stylesheet" href="/css/font-awesome.min.css">
+  <link rel="stylesheet" href="/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/css/ladda-themeless.min.css">
+  <link rel="stylesheet" href="/css/site.css?v=epeEnpDe2ePylbwvXPcNE5D8pZs2AE1iny6xogmOYBo">
+  
+
+    <link rel="stylesheet" href="/css/brand-dining.css">
+    <meta name="theme-color" content="#003660">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#003660"/>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#ffc40d">
+
+
+  
+  
+  <link href="/css/dining-menu.css?v=5BWWG-2HopuiCAZCwYXDfs4YumQJdtioCsfUYhEMXBg" rel="stylesheet" />
+  <link href="/css/bootstrap-select.min.css" rel="stylesheet" />
+
+
+</head>
+<body>
+
+
+<header>
+  <div class="container">
+    <div id="brand">
+          <img src="/img/header/ucsb-dining-lockup-white.svg" alt="UCSB Campus Dining">
+    </div>
+    <div id="login-logout">
+      
+    <a class="btn btn-link" href="/Account?returnurl=%2Fmenu%2Fday">
+      <i class="bi bi-box-arrow-in-right" style="margin-right: 0.5rem;"></i>Log in
+    </a>
+
+    </div>
+  </div>
+</header>
+
+<div class="container body-content">
+  
+
+
+
+
+
+
+<!-- Title/Social/Feedback ------------------------------------------------------------------------->
+<div class="row">
+  <div class="col-sm-12">
+    <div class="pull-left">
+      <h3>
+        <span style="margin-right: 15px;">
+          Sunday's Menu
+          <small class="disclaimer">1/3</small>
+        </span>
+        <br class="xs-break">
+        <a class="btn btn-xs btn-default" href="/menu/week"><i class="bi bi-arrow-right"></i> Go to Weekly Menu</a>
+        <button class="btn btn-xs btn-default" data-toggle="popover" data-placement="bottom" data-content="(v) vegetarian<br>(vgn) vegan<br>(w/nuts) contains nuts"><i class="bi bi-list"></i> Legend</button>
+
+      </h3>
+    </div>
+    <!--/pull-left-->
+    <div class="pull-right hidden-xs">
+      <a href="https://www.instagram.com/ucsbcampusdining/" class="social">
+  <img src="/img/areas/menu/instagram-icon.svg" width="24" height="24" alt="Instagram" />
+</a>
+<a href="https://www.facebook.com/ucsbCampusDining/" class="social">
+  <img src="/img/areas/menu/facebook-icon.svg" width="24" height="24" alt="Facebook" />
+</a>
+<a class="btn btn-sm btn-default" href="mailto:dsinclair@ucsb.edu?Subject=Dining Menu Feedback">
+  <i class="bi bi-envelope-open"></i> Provide Feedback
+</a>
+
+    </div>
+    <!--/pull-right-->
+  </div>
+  <!--/col-->
+</div>
+<!--/row-->
+
+<div class="row">
+  <div class="col-sm-12">
+    <p class="pull-right disclaimer">
+      Menus are subject to change
+    </p>
+  </div>
+  <!--/col-->
+</div>
+<!--/row-->
+
+
+
+
+  <div class="alert alert-warning" style="color: #000;">
+    <p>
+      In observance of the holiday break, De La Guerra, Carrillo, and Portola Dining Commons are closed after dinner (5-7:30 pm) on Friday (12/11/26). Ortega Takeout will be open 10 am- 3 pm on Friday (12/11/26). Carrillo, De La Guerra, and Portola Dining Commons will reopen for dinner from 5-8:30 pm on Sunday (1/3/27). Ortega Takeout reopens on Monday (1/4/27), with its normal hours.
+    </p>
+  </div>
+  <!--/alert-->
+
+
+
+
+<!-- Filter ------------------------------------------------------------------------->
+
+<div class="panel panel-default filter-panel visible-xs-block">
+  <div class="panel-body">
+    <h5 style="margin-bottom: 8px;">Quick filters</h5>
+    
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=carrillo" class="btn btn-primary">Carrillo</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=carrillo&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=carrillo&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=carrillo&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=de-la-guerra&dc=ortega" class="btn btn-primary">DLG & Ortega</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=portola" class="btn btn-primary">Portola</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=portola&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=portola&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=portola&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?m=breakfast&m=brunch&d=2026-12-21" class="btn btn-primary">Breakfast today</a>
+  <a href="?m=lunch&d=2026-12-21" class="btn btn-primary">Lunch today</a>
+  <a href="?m=dinner&m=late-night&d=2026-12-21" class="btn btn-primary">Tonight</a>
+</div>
+
+  </div>
+  <!--/panel-body-->
+</div>
+<!--/panel-->
+
+<div class="panel panel-default filter-panel">
+  <div class="panel-heading visible-xs" data-toggle="collapse" data-target="#filter-body">
+    <h5>Advanced filters <i id="filter-caret" class="bi bi-caret-down-fill"></i></h5>
+  </div>
+  <div class="collapse in" id="filter-body">
+    <div class="panel-body">
+      <form>
+        <!-- http://shoelace.io/#1bc0e0958607f97377ad6d8fccf1afca -->
+        <div class="row">
+          <div class="col-sm-9">
+            <!-- http://shoelace.io/#a6a35a22ac2ae9b7c0198a65cf7e3161 -->
+            <div class="row">
+              <div class="col-sm-6 col-md-4 form-group">
+
+                <select id="dc" name="dc" multiple="multiple" class="form-control selectpicker" title="Dining Common">
+                <option selected="selected" value="carrillo">Carrillo</option>
+<option selected="selected" value="de-la-guerra">De La Guerra</option>
+<option selected="selected" value="ortega">Ortega</option>
+<option selected="selected" value="portola">Portola</option>
+</select>
+              </div>
+              <!--/form-group-->
+
+              <div class="col-sm-6 col-md-3 form-group">
+
+                <select id="d" name="d" class="form-control selectpicker" title="Day">
+                <option value="2026-12-21">Today (12/21)</option>
+<option value="2026-12-22">Tomorrow (12/22)</option>
+<option value="2026-12-23">Wednesday (12/23)</option>
+<option value="2026-12-24">Thursday (12/24)</option>
+<option value="2026-12-25">Friday (12/25)</option>
+<option value="2026-12-26">Saturday (12/26)</option>
+<option value="2026-12-27">Sunday (12/27)</option>
+</select>
+              </div>
+              <!--/form-group-->
+
+              <div class="col-sm-6 col-md-3 form-group">
+
+                <select id="m" name="m" title="Meal" multiple="multiple" class="form-control selectpicker">
+                <option selected="selected" value="breakfast">Breakfast</option>
+<option selected="selected" value="brunch">Brunch</option>
+<option selected="selected" value="lunch">Lunch</option>
+<option selected="selected" value="dinner">Dinner</option>
+<option selected="selected" value="late-night">Late Night</option>
+</select>
+              </div>
+              <!--/form-group-->
+              <div class="col-sm-6 col-md-2 form-group">
+                <input id="search" name="food" type="text" class="form-control" placeholder="e.g. taco" value="">
+              </div>
+              <!--/form-group-->
+            </div>
+            <!--/inner row-->
+          </div>
+          <div class="col-sm-3">
+            <div class="form-group pull-right">
+              <button type="submit" class="btn btn-primary">Apply</button>
+              <a href="./" class="btn btn-default">Reset</a>
+            </div>
+          </div>
+        </div>
+        <!--/row-->
+      </form>
+      <div class="hidden-xs">
+        
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=carrillo" class="btn btn-primary">Carrillo</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=carrillo&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=carrillo&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=carrillo&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=de-la-guerra&dc=ortega" class="btn btn-primary">DLG & Ortega</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=de-la-guerra&dc=ortega&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?dc=portola" class="btn btn-primary">Portola</a>
+  <button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="caret"></span>
+    <span class="sr-only">Toggle Dropdown</span>
+  </button>
+  <ul class="dropdown-menu">
+    <li>
+      <a href="?dc=portola&m=breakfast&m=brunch&d=2026-12-21">Breakfast today</a>
+    </li>
+    <li>
+      <a href="?dc=portola&m=lunch&d=2026-12-21">Lunch today</a>
+    </li>
+    <li>
+      <a href="?dc=portola&m=dinner&m=late-night&d=2026-12-21">Tonight</a>
+    </li>
+  </ul>
+</div>
+
+<div class="btn-group btn-group-sm" style="margin-bottom: 0.5em;">
+  <a href="?m=breakfast&m=brunch&d=2026-12-21" class="btn btn-primary">Breakfast today</a>
+  <a href="?m=lunch&d=2026-12-21" class="btn btn-primary">Lunch today</a>
+  <a href="?m=dinner&m=late-night&d=2026-12-21" class="btn btn-primary">Tonight</a>
+</div>
+
+      </div>
+    </div>
+    <!--/panel-body-->
+  </div>
+  <!--/collapse-->
+</div>
+<!--/panel-->
+
+
+<div class="row" id="menu-row" data-filtered="False">
+
+
+
+      <div class="col-sm-6 col-md-6 col-lg-3">
+        <!-- Dining TagHelperMetadata.Common Section Header -->
+        <div class="alert section-heading-alert" style="display: flex; justify-content: space-between; align-items: center;">
+          <h4 style="display: inline-block;" data-toggle="collapse" data-target="#carrillo-body">
+            Carrillo <i id="carrillo-caret" class="bi bi-caret-down-fill"></i>
+          </h4>
+
+          <!-- Dining Cam Icon -->
+          <span style="display: inline-block;"
+                role="button"
+                aria-label="View Carrillo Dining Cam"
+                data-toggle="modal"
+                data-name="Carrillo"
+                data-code="carrillo"
+                data-target="#dining-cam-modal">
+            <i class="bi bi-camera"></i>
+          </span>
+        </div>
+        <!--/alert-->
+
+        <!-- Dining TagHelperMetadata.Common Section Body -->
+        <div class="collapse in" id="carrillo-body">
+                    
+<div class="alert alert-danger" role="alert">
+  <h5>Brunch not served at Carrillo</h5>
+</div>
+
+                    
+
+<div class="panel panel-default list-panel">
+  <div class="panel-heading">
+    <h5>
+      Dinner
+      <small class="text-nowrap disclaimer">5:00 PM - 8:30 PM</small>
+    </h5>
+  </div>
+  <div class="panel-body">
+
+      <dl>
+        <dt>Mongolian Grill</dt>
+
+          <dd>Sticky Rice (vgn)</dd>
+          <dd>Teriyaki Beef</dd>
+          <dd>Tofu Teriyaki Rice Bowl (vgn)</dd>
+          <dd>Ham &amp; Navy Bean Soup</dd>
+      </dl>
+      <dl>
+        <dt>Salads</dt>
+
+          <dd>Caesar Salad</dd>
+      </dl>
+      <dl>
+        <dt>Euro</dt>
+
+          <dd>Pork Chile Verde and Rice</dd>
+          <dd>Baked Acorn Squash (v)</dd>
+          <dd>Mixed Vegetables (vgn)</dd>
+          <dd>Black Beans (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Pasta</dt>
+
+          <dd>Penne Pasta (vgn)</dd>
+          <dd>Pasta Carbonara</dd>
+          <dd>Fresh Basil Pesto (v)</dd>
+          <dd>Baked Potato (vgn)</dd>
+          <dd>Baked Sweet Potato (vgn)</dd>
+          <dd>Black Beans (vgn)</dd>
+          <dd>Indian Lentils w/Long Grain Rice (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Pizza</dt>
+
+          <dd>Sausage Pizza</dd>
+          <dd>Cheese Pizza (v)</dd>
+          <dd>Garlic Pizza Sticks with Marinara (v)</dd>
+      </dl>
+      <dl>
+        <dt>Bakery</dt>
+
+          <dd>Hawaiian Sweet Bread (v)</dd>
+          <dd>Tres Leches Cake (v)</dd>
+      </dl>
+  </div>
+  <!--/panel-body meal-->
+</div>
+<!--/panel meal-->
+
+        </div>
+        <!--/dc-menu-collapse-->
+      </div>
+      <!--/col-->
+      <div class="col-sm-6 col-md-6 col-lg-3">
+        <!-- Dining TagHelperMetadata.Common Section Header -->
+        <div class="alert section-heading-alert" style="display: flex; justify-content: space-between; align-items: center;">
+          <h4 style="display: inline-block;" data-toggle="collapse" data-target="#de-la-guerra-body">
+            De La Guerra <i id="de-la-guerra-caret" class="bi bi-caret-down-fill"></i>
+          </h4>
+
+          <!-- Dining Cam Icon -->
+          <span style="display: inline-block;"
+                role="button"
+                aria-label="View De La Guerra Dining Cam"
+                data-toggle="modal"
+                data-name="De La Guerra"
+                data-code="de-la-guerra"
+                data-target="#dining-cam-modal">
+            <i class="bi bi-camera"></i>
+          </span>
+        </div>
+        <!--/alert-->
+
+        <!-- Dining TagHelperMetadata.Common Section Body -->
+        <div class="collapse in" id="de-la-guerra-body">
+                    
+<div class="alert alert-danger" role="alert">
+  <h5>Brunch not served at De La Guerra</h5>
+</div>
+
+                    
+
+<div class="panel panel-default list-panel">
+  <div class="panel-heading">
+    <h5>
+      Dinner
+      <small class="text-nowrap disclaimer">5:00 PM - 8:30 PM</small>
+    </h5>
+  </div>
+  <div class="panel-body">
+
+      <dl>
+        <dt>Blue Plate Special</dt>
+
+          <dd>Cream of Mushroom Soup (v)</dd>
+          <dd>Roast Beef</dd>
+          <dd>Vegetable Turnover (v)</dd>
+          <dd>Rice Pilaf (vgn)</dd>
+          <dd>Vegetable Medley (vgn)</dd>
+          <dd>Baked Potato (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Taqueria (East Side)</dt>
+
+          <dd>Pork Chile Verde Tostada</dd>
+          <dd>Bean &amp; Rice Tostada (vgn)</dd>
+          <dd>Green Rice (vgn)</dd>
+          <dd>Refried Beans (vgn)</dd>
+          <dd>Flour Tortilla (vgn)</dd>
+          <dd>Corn Tortilla (vgn)</dd>
+          <dd>Wheat Tortilla (vgn)</dd>
+          <dd>Fire Roasted Tomato Salsa (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Pizza</dt>
+
+          <dd>Sausage Pizza</dd>
+          <dd>Cheese Pizza (v)</dd>
+          <dd>Pesto Cheese Pizza (v)</dd>
+          <dd>Herb Breadsticks (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>To Order</dt>
+
+          <dd>Chicken &amp; Vegetable Stir Fry</dd>
+          <dd>Tofu Vegetable Stir Fry (vgn)</dd>
+          <dd>Long Grain Rice (vgn)</dd>
+          <dd>Brown Rice (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Salads/Deli (West Side)</dt>
+
+          <dd>Tabouli Salad (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Bakery</dt>
+
+          <dd>Swirled Herb Bread (v)</dd>
+          <dd>Kahlua Chocolate Cake (v)</dd>
+      </dl>
+  </div>
+  <!--/panel-body meal-->
+</div>
+<!--/panel meal-->
+
+        </div>
+        <!--/dc-menu-collapse-->
+      </div>
+      <!--/col-->
+      <div class="col-sm-6 col-md-6 col-lg-3">
+        <!-- Dining TagHelperMetadata.Common Section Header -->
+        <div class="alert section-heading-alert" style="display: flex; justify-content: space-between; align-items: center;">
+          <h4 style="display: inline-block;" data-toggle="collapse" data-target="#ortega-body">
+            Ortega <i id="ortega-caret" class="bi bi-caret-down-fill"></i>
+          </h4>
+
+          <!-- Dining Cam Icon -->
+          <span style="display: inline-block;"
+                role="button"
+                aria-label="View Ortega Dining Cam"
+                data-toggle="modal"
+                data-name="Ortega"
+                data-code="ortega"
+                data-target="#dining-cam-modal">
+            <i class="bi bi-camera"></i>
+          </span>
+        </div>
+        <!--/alert-->
+
+        <!-- Dining TagHelperMetadata.Common Section Body -->
+        <div class="collapse in" id="ortega-body">
+              
+<div class="alert alert-danger" role="alert">
+  <h5>Ortega is closed on Sunday</h5>
+</div>
+
+        </div>
+        <!--/dc-menu-collapse-->
+      </div>
+      <!--/col-->
+      <div class="col-sm-6 col-md-6 col-lg-3">
+        <!-- Dining TagHelperMetadata.Common Section Header -->
+        <div class="alert section-heading-alert" style="display: flex; justify-content: space-between; align-items: center;">
+          <h4 style="display: inline-block;" data-toggle="collapse" data-target="#portola-body">
+            Portola <i id="portola-caret" class="bi bi-caret-down-fill"></i>
+          </h4>
+
+          <!-- Dining Cam Icon -->
+          <span style="display: inline-block;"
+                role="button"
+                aria-label="View Portola Dining Cam"
+                data-toggle="modal"
+                data-name="Portola"
+                data-code="portola"
+                data-target="#dining-cam-modal">
+            <i class="bi bi-camera"></i>
+          </span>
+        </div>
+        <!--/alert-->
+
+        <!-- Dining TagHelperMetadata.Common Section Body -->
+        <div class="collapse in" id="portola-body">
+                    
+<div class="alert alert-danger" role="alert">
+  <h5>Brunch not served at Portola</h5>
+</div>
+
+                    
+
+<div class="panel panel-default list-panel">
+  <div class="panel-heading">
+    <h5>
+      Dinner
+      <small class="text-nowrap disclaimer">5:00 PM - 8:30 PM</small>
+    </h5>
+  </div>
+  <div class="panel-body">
+
+      <dl>
+        <dt>Greens &amp; Grains</dt>
+
+          <dd>Baked Sweet Potato (vgn)</dd>
+          <dd>Yellow Rice (vgn)</dd>
+          <dd>Miso Broth Soup with Spinach (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>Salad Bar Featured Items</dt>
+
+          <dd>Roasted Cauliflower w/Garlic (vgn)</dd>
+          <dd>Pickled Red Onion (vgn)</dd>
+          <dd>Bulgur Wheat (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>The Brick</dt>
+
+          <dd>Cheese Pizza (v)</dd>
+          <dd>Creamy Pesto Sauce (v)</dd>
+          <dd>Penne Pasta (vgn)</dd>
+          <dd>Greek Tomato Sauce (vgn)</dd>
+          <dd>Bowtie Pasta</dd>
+      </dl>
+      <dl>
+        <dt>Bakery</dt>
+
+          <dd>Hawaiian Sweet Bread (v)</dd>
+          <dd>Very Chocolate Cake w/Chocolate Icing(v)</dd>
+      </dl>
+      <dl>
+        <dt>Chef&#x27;s Choice</dt>
+
+          <dd>Chicken Cacciatore</dd>
+          <dd>Pasta with Olive Oil (vgn)</dd>
+          <dd>Risotto with Fresh Vegetables (vgn)</dd>
+          <dd>Steamed Broccoli &amp; Cauliflower (vgn)</dd>
+      </dl>
+      <dl>
+        <dt>International</dt>
+
+          <dd>Baked Cod w/Tamari Ginger Sauce</dd>
+          <dd>Long Grain Rice (vgn)</dd>
+          <dd>Spanish Spiced Lentils (vgn)</dd>
+          <dd>Spinach with Garlic &amp; Ginger (vgn)</dd>
+          <dd>Calamari Roll</dd>
+          <dd>Vegetable Roll (vgn)</dd>
+      </dl>
+  </div>
+  <!--/panel-body meal-->
+</div>
+<!--/panel meal-->
+
+        </div>
+        <!--/dc-menu-collapse-->
+      </div>
+      <!--/col-->
+</div>
+<!--/row-->
+
+<!-- Title/Social/Feedback ------------------------------------------------------------------------->
+<p class="visible-xs-block">
+  <a href="https://www.instagram.com/ucsbcampusdining/" class="social">
+  <img src="/img/areas/menu/instagram-icon.svg" width="24" height="24" alt="Instagram" />
+</a>
+<a href="https://www.facebook.com/ucsbCampusDining/" class="social">
+  <img src="/img/areas/menu/facebook-icon.svg" width="24" height="24" alt="Facebook" />
+</a>
+<a class="btn btn-sm btn-default" href="mailto:dsinclair@ucsb.edu?Subject=Dining Menu Feedback">
+  <i class="bi bi-envelope-open"></i> Provide Feedback
+</a>
+
+</p>
+
+<!-- DiningCam Modal -->
+<div class="modal fade" id="dining-cam-modal" tabindex="-1" role="dialog" aria-labelledby="dining-cam-label">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn btn-primary btn-sm pull-right" data-dismiss="modal">Close</button>
+        <h4 class="modal-title" id="dining-cam-label">Loading</h4>
+      </div>
+      <div class="modal-body">
+        <img id="dining-cam-img" data-code="" src="/img/areas/menu/dining-loading-spinner.svg" width="1024" height="576" alt="Dining Cam" class="img-responsive img-rounded" style="cursor: pointer;">
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End DiningCam Modal -->
+
+
+
+
+
+</div>
+<footer>
+  <div class="container">
+
+    <div class="row">
+      <div class="col-sm-6">
+        <p>
+          v<text>26.25</text>
+          ✨
+          
+            Prod
+          
+          
+          
+        </p>
+      </div>
+      <!--/col-->
+      <div class="col-sm-6">
+        <div class="pull-right">
+          <p class="text-right">
+            &#169; Regents of the University of California
+          </p>
+          <p class="text-right">
+
+            <a href="/accessibility">Accessibility</a>
+
+            <span class="hidden-xs">✨</span><br class="xs-break">
+
+            <a href="https://www.privacy.ucsb.edu/information-privacy/website-privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+              Privacy
+            </a> <i class="bi bi-box-arrow-up-right"></i>
+
+            <span class="hidden-xs">✨</span><br class="xs-break">
+
+            <a href="http://www.ucsb.edu/terms-of-use" target="_blank">Terms of use</a> <i class="bi bi-box-arrow-up-right"></i>
+
+            <br class="xs-break">
+          </p>
+        </div>
+        <!--/pull-right-->
+      </div>
+      <!--/col-->
+    </div>
+    <!--/row-->
+  </div>
+</footer>
+
+
+
+
+
+
+  <script src="/js/bootstrap.js?v=wEIGNdtj0XaKlrTs3u0i9e9_hCzvG_ZNdg7Etdtt-w4"></script>
+
+<script src="/js/runtime.js?v=n7Kt57waexMytzrju2ymayUWAh_WhghOw3myRAXHleo"></script>
+<script src="/js/site.js?v=1DY4_OqNei1vJUqdGl-SvPxooe_tLHbXeU5XpbswzEQ"></script>
+
+  
+  <script src="/js/areas/menu/dining-menu.js?v=j995kZpl1iFjJgeIPaP_p8q8docdsnIFQpSnGBWsBs0"></script>
+  <script>
+    // https://developer.snapappointments.com/bootstrap-select/
+    $('select#d').selectpicker({
+      header: 'Select One',
+      showTick: true
+    });
+
+    $('select#dc').selectpicker({
+      header: 'Select One or More',
+      showTick: true,
+      actionsBox: true,
+      deselectAllText: 'Clear',
+      selectAllText: 'All',
+      selectedTextFormat: 'count > 2',
+      countSelectedText: function (num, all) {
+        if (num === 1) {
+          return '{0} Dining Commons';
+        } else if (num === all) {
+          return 'All Dining Commons';
+        } else {
+          return '{0} Dining Commons';
+        }
+      }
+    });
+
+    $('select#m').selectpicker({
+      header: 'Select One or More',
+      showTick: true,
+      actionsBox: true,
+      deselectAllText: 'Clear',
+      selectAllText: 'All',
+      selectedTextFormat: 'count > 2',
+      countSelectedText: function (num, all) {
+        if (num === 1) {
+          return '{0} Meal';
+        } else if (num === all) {
+          return 'All Meals';
+        } else {
+          return '{0} Meals';
+        }
+      }
+    });
+  </script>
+
+  <script>
+    $(function () {
+      $('[data-toggle="popover"]').popover({ html: true });
+    })
+  </script>
+
+
+</body>
+</html>

@@ -1,5 +1,20 @@
 # Lagoon Web — Changelog
 
+## [2026-12-22] — Dining menu pages
+
+- **`/dining/{carrillo,de-la-guerra,ortega,portola}`**: today's and tomorrow's
+  menu with meal hours, from UCSB Campus Dining's public daily menu page, so
+  no API key. `/dining` goes to the dining menu guide, which links all four.
+- **Cheap to serve:** four static pages rebuilt at most every 30 minutes,
+  sharing one UCSB request per day of menus per hour, and outside middleware.
+  Dates and `searchParams` stay out of the route on purpose.
+- **"Today" and "open now" are decided in the browser** on the campus clock,
+  so a page cached last night is still right this morning.
+- **Closed and unreadable are different answers.** If UCSB's page is down,
+  changes its markup or shows another date, the page says it couldn't read
+  the menu and links to UCSB. It says "closed" only when UCSB does.
+- `npm run test:dining` runs it against saved UCSB pages, in CI too.
+
 ## [2026-12-21] — Join a "When are we free?" group without the app
 
 - **`/f/{id}`** takes a first name and the times you're busy, on any phone,

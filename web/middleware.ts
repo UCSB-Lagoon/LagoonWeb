@@ -6,10 +6,10 @@ export async function middleware(request: NextRequest) {
 }
 
 // Static files, sitemaps, robots, the manifest and the course pages need no
-// session. /courses is ~10k crawler-heavy static pages; skipping it here keeps
-// every crawl of them from invoking middleware at all.
+// session. /courses is ~10k crawler-heavy static pages and /dining is four
+// cached ones; skipping them here keeps those visits from invoking middleware.
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|courses|.*\\.(?:ico|svg|png|jpg|jpeg|gif|webp|avif|woff2?|ttf|txt|xml|json|webmanifest|css|js|map)$).*)",
+    "/((?!_next/static|_next/image|courses|dining/|.*\\.(?:ico|svg|png|jpg|jpeg|gif|webp|avif|woff2?|ttf|txt|xml|json|webmanifest|css|js|map)$).*)",
   ],
 };
