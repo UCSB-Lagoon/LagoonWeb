@@ -1,23 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FreeHeatmap } from "@/components/share/free-heatmap";
+import { FreeGroupLive } from "@/components/share/free-group-live";
 import { ShareCTA } from "@/components/share/share-cta";
 import { logShareClick } from "@/lib/share-click";
-import {
-  fetchFreeGroup,
-  headline,
-  isWholeDay,
-  longDayName,
-  membersLine,
-  range,
-  dayName,
-} from "@/lib/share";
+import { fetchFreeGroup, headline, membersLine } from "@/lib/share";
 
 /**
  * /f/{id} — a "When are we free?" group. Readable by anyone with the link,
- * no account: who's in, the times everyone with a schedule is free, and a
- * heatmap of the week. Joining happens in the app, which is the point —
- * every friend who wants the answer adds their schedule.
+ * no account: who's in, the times everyone is free, and a heatmap of the week.
+ * Joining works here too (iOS migration 110): a first name and the times
+ * you're busy. Until Dec 2026 it took the app, and no one who opened a group
+ * link ever joined.
  */
 
 type Params = { params: Promise<{ id: string }>; searchParams: Promise<{ r?: string; s?: string }> };
@@ -30,9 +23,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!group) return { title: "When are we free?", robots: { index: false } };
   const h = headline(group);
   const title = group.title ? `${group.title} · When are we free?` : `When are we free? · ${group.created_by_name}`;
+  const ask = group.guest_slots_left === undefined ? "Add your schedule in Lagoon" : "Add your times, no app needed,";
   const description = h.mark
-    ? `${h.lead} ${h.mark}. ${membersLine(group)}. Add your schedule in Lagoon to count.`
-    : `${membersLine(group)}. Add your schedule in Lagoon and it finds the times you're all free.`;
+    ? `${h.lead} ${h.mark}. ${membersLine(group)}. ${ask} to count.`
+    : `${membersLine(group)}. ${ask} and it finds when you're all free.`;
   return {
     title: { absolute: title },
     description,
@@ -62,71 +56,12 @@ export default async function FreeGroupPage({ params, searchParams }: Params) {
     );
   }
 
-  const h = headline(group);
   return (
     <div className="max-w-xl mx-auto px-5 pt-14 pb-24">
-      <p className="text-xs font-black tracking-[0.14em] uppercase text-ink-500">
-        {group.title ?? `${group.created_by_name}'s group`} · When are we free?
-      </p>
-      <h1 className="mt-3 font-display text-[34px] sm:text-[46px] leading-[1.04] font-extrabold tracking-[-0.03em] text-ink-900">
-        {h.lead}
-        {h.mark ? (
-          <>
-            <br />
-            <mark className="px-1 rounded-sm bg-gold-500 text-on-accent [box-decoration-break:clone] [-webkit-box-decoration-break:clone]">
-              {h.mark}
-            </mark>
-          </>
-        ) : null}
-      </h1>
-      <p className="mt-4 text-base text-ink-500">{membersLine(group)}</p>
-
-      <ShareCTA
-        kind="free_group"
-        appPath={`free/${group.id}`}
-        label="Add my schedule — get Lagoon free"
-        note="Lagoon reads your GOLD schedule in about 30 seconds. No one in the group sees your classes, only when you're free."
-      />
-
-      {group.scheduled_count >= 2 && group.best.length > 0 ? (
-        <section className="mt-12">
-          <h2 className="text-xs font-black tracking-[0.14em] uppercase text-ink-500">Everyone&apos;s free</h2>
-          <ul className="mt-3 divide-y divide-cream-200 border-y border-cream-200">
-            {group.best.map((w, i) => (
-              <li key={i} className="flex items-baseline gap-4 py-3">
-                <span className="w-10 font-mono text-sm text-ink-400">{dayName(w.d)}</span>
-                <span className="font-semibold text-ink-900">
-                  {isWholeDay(w, group) ? `All day — no one has class ${longDayName(w.d)}` : range(w.s, w.e)}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
-
-      {group.scheduled_count >= 1 ? (
-        <section className="mt-10">
-          <h2 className="mb-3 text-xs font-black tracking-[0.14em] uppercase text-ink-500">The week</h2>
-          <FreeHeatmap group={group} />
-        </section>
-      ) : null}
-
-      <section className="mt-10">
-        <h2 className="text-xs font-black tracking-[0.14em] uppercase text-ink-500">Who&apos;s in</h2>
-        <ul className="mt-3 divide-y divide-cream-200">
-          {group.members.map((m, i) => (
-            <li key={i} className="flex items-center justify-between py-3">
-              <span className="font-semibold text-ink-900">{m.name}</span>
-              <span className={m.has_schedule ? "text-sm text-ink-700" : "text-sm text-ink-400"}>
-                {m.has_schedule ? "Schedule in" : "No classes yet"}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
+      <FreeGroupLive initial={group} />
       <p className="mt-10 text-xs text-ink-400">
-        Free times come from everyone&apos;s classes in Lagoon, Monday to Friday, 8 AM to 8 PM.{" "}
+        Free times come from everyone&apos;s classes in Lagoon and the times people add here, Monday to Friday, 8 AM to
+        8 PM. <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>{" · "}
         <Link href="/" className="underline underline-offset-2">What&apos;s Lagoon?</Link>
       </p>
     </div>

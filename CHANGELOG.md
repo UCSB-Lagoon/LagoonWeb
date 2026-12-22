@@ -1,5 +1,23 @@
 # Lagoon Web — Changelog
 
+## [2026-12-21] — Join a "When are we free?" group without the app
+
+- **`/f/{id}`** takes a first name and the times you're busy, on any phone,
+  with no app or account (iOS migration 110). Drag over a class or tap for an
+  hour; the group's answer updates in place. The same browser can change or
+  remove your times later.
+- **Nothing shows until 110 is live**: the page offers it only when
+  `free_group_view` returns `guest_slots_left`, so this can deploy first.
+- **The browser calls Supabase itself** (`lib/free-guest.ts`), so a save costs
+  no Vercel CPU, and never reloads the page, which would log a second click.
+- **The edit token** stays in that browser's storage. It goes to the app only
+  when someone taps "Open it there", never into a page URL or a link's `href`,
+  where the analytics scripts could read it.
+- `lib/share.ts` split: types and wording are in `lib/share-format.ts`, so
+  browser components don't ship the Supabase client.
+- `npm run test:groups` runs the whole flow at phone size, in CI too.
+- **/privacy** says what a group stores about people who join from the web.
+
 ## [2026-12-05] — /me reads explicit profile columns
 
 - **`getMe()`** selected `*` from `user_profiles`. It now asks for
