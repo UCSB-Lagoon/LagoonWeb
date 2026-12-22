@@ -18,7 +18,8 @@ const readDay = unstable_cache(
     if (!day) throw new Error(`UCSB dining menu ${date}: page not recognised`);
     return day;
   },
-  ["ucsb-dining-day-v1"],
+  // The source is part of the key so test menus and real ones never mix.
+  ["ucsb-dining-day-v1", SOURCE],
   { revalidate: 3600 },
 );
 
