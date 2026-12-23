@@ -28,7 +28,7 @@ export default function PrivacyPage() {
     <div className="article-shell">
       <header className="page-hero">
         <h1>Privacy</h1>
-        <p>For the Lagoon app and lagoonucsb.com. Last updated 18 November 2026.</p>
+        <p>For the Lagoon app and lagoonucsb.com. Last updated 21 December 2026.</p>
       </header>
 
       <article className="article-card">
@@ -47,11 +47,14 @@ export default function PrivacyPage() {
         <ul>
           <li><strong>Your schedule</strong> is stored on your phone and synced to your account so friends can see shared classes and free time.</li>
           <li><strong>Friends, study groups and messages</strong> are seen by the people in them.</li>
+          <li><strong>A profile photo</strong> (optional) is shown with your name.</li>
+          <li><strong>Your location</strong>, only if you turn on sharing in the live map. It&apos;s off until you do, sent only while Lagoon is open, and rounded to about 25 meters. Friends see you by name; other signed-in students see a pin with no name. We keep only your latest spot, never a history, and it&apos;s deleted when you turn sharing off, or within a day if you just stop using the app. Walking times come from Apple Maps; Lagoon&apos;s servers never see the location used for them.</li>
           <li><strong>Your phone number</strong> (optional) is never shown to anyone. It lets friends who already have your number find you on Lagoon.</li>
           <li><strong>Your contacts</strong>, if you let Lagoon check them: the phone numbers and email addresses in them are compared with Lagoon accounts to show you who&apos;s here. Lagoon never stores your contacts, and their names never leave your phone. Invites you text go through Messages.</li>
           <li><strong>Chapters.</strong> The chapter you say you&apos;re in is shown only to your friends, and you can hide it from them too. Everyone else sees a member count from five members; that count is public on the <Link href="/cup">Chapter Cup</Link>. Officers see the name and year of people who RSVP to their events.</li>
           <li><strong>Your hall</strong> (optional): the residence hall or apartment you pick. If you show up there, friends who live there see you, and so do other students who live there and show up too. If you don&apos;t, nobody sees your name. The hall&apos;s count appears once three people have joined.</li>
           <li><strong>&ldquo;I&apos;m going&rdquo;</strong> on a campus event: your friends see your first name; everyone else sees only a count, once three people are going.</li>
+          <li><strong>Level rankings</strong> (only if you join them): your level toward graduation. Your friends see it with your first name and last initial, and so do other students on the rankings unless you&apos;ve turned off being found in search. The units you enter stay on your phone, and leaving deletes your level from the rankings. When you set your level, it&apos;s also recorded in the usage reports below, even if you don&apos;t join, and leaving doesn&apos;t remove it there.</li>
           <li><strong>&ldquo;When are we free?&rdquo; groups.</strong> Anyone with a group&apos;s link sees members&apos; first names and last initials and when everyone is free, never anyone&apos;s classes. You can add yourself on this website without an account: we store only the name you type and the times you mark as busy. The person who made the group can remove you, you can remove yourself from the same browser, and both are erased when the quarter ends.</li>
           <li><strong>Secret Santa</strong>, if you join one: that you&apos;re in it, and the wishlist you write. Anyone with the exchange&apos;s link sees its name and members&apos; first names and last initials. Only you can see who you&apos;re buying for, and only the person who drew you can read your wishlist. The organizer can&apos;t see either.</li>
           <li><strong>Officers</strong> who ask for access or report money raised share their name, UCSB email, note and any proof with the Lagoon team only, to verify it. A verified total is public on the Chapter Cup.</li>
