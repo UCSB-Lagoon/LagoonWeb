@@ -1,5 +1,20 @@
 # Lagoon Web — Changelog
 
+## [2026-12-28] — /2027, for students starting in Fall 2027
+
+- **`/2027`**: every date from now to September 23 for first-years and
+  transfers, links to the four live dining menus, and the dorm, GOLD and
+  move-in guides. The date that's due next is marked, on the campus clock.
+- **Dates live in `lib/incoming.ts`**, copied from UCSB Admissions and the
+  campus calendar on December 28, 2026. Check them again before March 10.
+  Move-in days aren't posted yet, and the page says so.
+- **Nothing to keep warm:** one static page, outside middleware. It works
+  without JavaScript, showing both lists.
+- Linked from the guides page and five new-student guides, and added to the
+  sitemap and `llms.txt`.
+- `npm run test:e2e` honors `PW_CHANNEL=chrome` like the other suites. Without
+  it, on a Mac with no Playwright Chromium, every browser test fails to start.
+
 ## [2026-12-22] — Dining menu pages
 
 - **`/dining/{carrillo,de-la-guerra,ortega,portola}`**: today's and tomorrow's
