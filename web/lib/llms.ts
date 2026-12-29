@@ -93,6 +93,7 @@ export async function buildLlmsTxt() {
     "",
     `- ${courseLine}`,
     `- UCSB dining menus and meal hours for today and tomorrow, from UCSB Campus Dining: ${DINING_HALLS.map(h => mdLink(h.name, `/dining/${h.slug}`)).join(", ")}.`,
+    `- ${mdLink("New to UCSB, fall 2027", "/2027")}: dates for first-year and transfer students starting in Fall 2027, with dining, dorm and registration links.`,
     `- ${mdLink("Student guides", "/guides")}: answers to everyday UCSB questions, listed below.`,
     `- ${mdLink("About Lagoon", "/company")}: who builds it and why.`,
     `- ${mdLink("Privacy", "/privacy")}: what the app collects and what it doesn't.`,

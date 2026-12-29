@@ -10,6 +10,6 @@ export async function middleware(request: NextRequest) {
 // cached ones; skipping them here keeps those visits from invoking middleware.
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|courses|dining/|.*\\.(?:ico|svg|png|jpg|jpeg|gif|webp|avif|woff2?|ttf|txt|xml|json|webmanifest|css|js|map)$).*)",
+    "/((?!_next/static|_next/image|courses|dining/|2027$|.*\\.(?:ico|svg|png|jpg|jpeg|gif|webp|avif|woff2?|ttf|txt|xml|json|webmanifest|css|js|map)$).*)",
   ],
 };

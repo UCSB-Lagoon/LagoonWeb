@@ -22,7 +22,7 @@ export default defineConfig({
   // picking that spec up here (which a bare `playwright test`, i.e.
   // `npm run test:e2e`, otherwise would) runs it against a live database and
   // trips its own fixture guard.
-  testIgnore: /(?:visual|courses|free-group|dining)\.spec\.ts/,
+  testIgnore: /(?:visual|courses|free-group|dining|incoming)\.spec\.ts/,
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
@@ -36,7 +36,7 @@ export default defineConfig({
     trace: "on-first-retry",
   },
   projects: [
-    { name: "chromium", use: { ...devices["Desktop Chrome"], viewport: { width: 1280, height: 900 } } },
+    { name: "chromium", use: { ...devices["Desktop Chrome"], viewport: { width: 1280, height: 900 }, channel: process.env.PW_CHANNEL } },
   ],
   // Port 3101, not 3000, and never reused.
   //

@@ -1,8 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
 
-/** Dining pages on a phone, against saved UCSB pages: no test calls UCSB. */
+/** Dining pages and /2027 on a phone, against saved UCSB pages: no test calls UCSB. */
 export default defineConfig({
-  testDir: "./e2e", testMatch: /dining\.spec\.ts/, workers: 1, reporter: "list",
+  testDir: "./e2e", testMatch: /(dining|incoming)\.spec\.ts/, workers: 1, reporter: "list",
   use: { baseURL: "http://localhost:3116", trace: "on-first-retry" },
   projects: [{
     name: "phone",

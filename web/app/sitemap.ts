@@ -17,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/",            priority: 1.0,  change: "daily"   },   // marketing homepage
     { path: "/courses",     priority: 0.9,  change: "weekly"  },
     ...DINING_HALLS.map((h) => ({ path: `/dining/${h.slug}`, priority: 0.9, change: "daily" as const })),
+    { path: "/2027",        priority: 0.8,  change: "monthly" },   // new students, Fall 2027
     { path: "/hub",         priority: 0.9,  change: "daily"   },   // live dashboard
     { path: "/leaderboard", priority: 0.85, change: "daily"   },
     { path: "/challenges",  priority: 0.7,  change: "weekly"  },
