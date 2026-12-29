@@ -1,5 +1,27 @@
 # Lagoon Web — Changelog
 
+## [2026-12-28] — The campus homepage and /support
+
+- The homepage uses four original screenprint scenes, an approximate solar clock
+  at UCSB, optional scene selection and three illustrated landmarks. The pins
+  are shortcuts on artwork, not a navigational map. The campus map is linked.
+- The HTML stays static. `app/campus-now.json/route.ts` revalidates every 30
+  minutes, combining the existing dining cache, UCSB Library main hours and
+  NWS observations at Santa Barbara Airport. Unknown hours stay unknown.
+  Weather older than three hours falls back to a forecast link.
+- Refresh the L&S dates in `lib/coast.ts` alongside the iOS registrar table
+  before Summer 2027. Seasonal promotions are editorial windows. They never
+  assign an individual pass time, move-in date or final.
+- /2027 and the course explorer remain standalone destinations. The homepage
+  adds weekly meetings, estimated GPA and a finals list with overlap checks.
+  Optional browser storage uses lagoon-campus-plan-v1. No account sync.
+- /support now serves Apple's listed support URL. On hosting recovery check
+  /support, /privacy, /campus-now.json, all hall pages, /2027 and the app
+  association manifest before resuming distribution of website links.
+- Run `PW_CHANNEL=chrome npm run test:e2e` with the CI Supabase placeholders
+  or a configured local environment. The visual suite freezes the campus clock
+  and feed on the homepage.
+
 ## [2026-12-28] — /2027, for students starting in Fall 2027
 
 - **`/2027`**: every date from now to September 23 for first-years and

@@ -25,6 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/map",         priority: 0.85, change: "weekly"  },
     { path: "/captains",    priority: 0.7,  change: "monthly" },
     { path: "/privacy",     priority: 0.3,  change: "yearly"  },
+    { path: "/support", priority: 0.5, change: "monthly" },
     // /login and /me are intentionally excluded — robots.ts disallows them,
     // so listing them here would be a contradictory crawl signal.
   ];

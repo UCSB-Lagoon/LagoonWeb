@@ -1,0 +1,416 @@
+.coast {
+  --lagoon: var(--color-coast-ink);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.dark .coast {
+  --lagoon: var(--teal);
+}
+.coast .shore {
+  width: min(89%, 1360px);
+  margin: auto;
+}
+.coast :is(section, form) {
+  scroll-margin-top: 100px;
+}
+.coast :is(a, button, select) {
+  cursor: pointer;
+}
+.coast :is(a, button):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.coast :focus-visible {
+  outline: 3px solid var(--lagoon);
+  outline-offset: 4px;
+}
+.coast :is(h1, h2, h3, p, form, figure, fieldset) {
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+.coast p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.coast .hero,
+.coast .explore {
+  display: grid;
+  grid-template-columns: 43fr 57fr;
+  align-items: center;
+  gap: 4%;
+}
+.coast .hero {
+  padding: clamp(36px, 4vw, 62px) 0;
+}
+.coast .eyebrow,
+.coast figcaption {
+  font:
+    600 12px/1.5 Menlo,
+    monospace;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.coast h1 {
+  font:
+    normal clamp(66px, 7.6vw, 116px) / 0.95 Georgia,
+    serif;
+  letter-spacing: -0.068em;
+  margin: 22px 0;
+}
+.coast h1 em {
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  color: var(--lagoon);
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+.coast .hero p {
+  font-size: clamp(17px, 1.43vw, 21px);
+  max-width: 420px;
+}
+.coast .call,
+.coast figcaption,
+.coast .examples,
+.coast .shortcuts,
+.coast .today,
+.coast .line,
+.coast .switches,
+.coast li,
+.coast form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.coast .call {
+  margin-top: 26px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.coast .download {
+  background: var(--gold);
+  color: var(--on-accent);
+  padding: 15px 22px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 650;
+}
+.coast .incoming,
+.coast p a,
+.coast .shortcuts a {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--lagoon);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.coast .incoming {
+  display: inline-block;
+  margin-top: 19px;
+}
+.coast .view {
+  position: relative;
+}
+.coast .view img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px 6px 42% 6px / 6px 6px 23% 6px;
+}
+.coast .view button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--ink-light);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-coast-deep);
+  color: var(--ink-light);
+}
+.coast .view button:is(:hover, :focus-visible, [aria-expanded="true"]) {
+  color: var(--on-accent);
+  background: var(--gold);
+}
+.coast figcaption,
+.coast .today,
+.coast .line,
+.coast li {
+  justify-content: space-between;
+}
+.coast figcaption {
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 8px;
+  color: var(--ink-soft);
+}
+.coast figcaption select {
+  font: inherit;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--bg);
+  padding: 7px 0;
+  border: none;
+}
+.coast .place {
+  padding: 14px 18px;
+  background: var(--bg-alt);
+  border-radius: 8px;
+}
+.coast .place p {
+  font-size: 16px;
+}
+.coast h2 {
+  font:
+    normal clamp(36px, 3.5vw, 54px) / 1.08 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 10px 0 12px;
+}
+.coast .ocean {
+  background: var(--color-coast-deep);
+  color: var(--ink-light);
+  padding: 44px 0;
+}
+.coast .ocean p {
+  color: var(--ink-light);
+}
+.coast .ocean .eyebrow {
+  color: var(--teal);
+}
+.coast .ocean form {
+  background: var(--ink-light);
+  color: var(--color-coast-deep);
+  padding: 9px 10px 9px 20px;
+  flex-wrap: nowrap;
+  border-radius: 9px;
+}
+.coast .ocean input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-size: 18px;
+}
+.coast .ocean input::placeholder {
+  color: var(--color-navy-500);
+}
+.coast .ocean button {
+  background: var(--gold);
+  color: var(--on-accent);
+  border-radius: 6px;
+  width: 48px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+}
+.coast .examples {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.coast .examples a {
+  color: inherit;
+  border-bottom: 1px solid;
+}
+.coast .today {
+  padding: 36px 0 18px;
+}
+.coast .live {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+}
+.coast h3 {
+  font-size: 20px;
+  letter-spacing: -0.035em;
+  margin: 16px 0 12px;
+}
+.coast .line,
+.coast li {
+  border-top: 1px solid var(--line-strong);
+  font-size: 15px;
+  color: inherit;
+  padding: 15px 0;
+  gap: 5px 14px;
+}
+.coast .line small {
+  width: 100%;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.coast #planner {
+  margin: 44px 0 0;
+  border-block: 1px solid var(--line-strong);
+  padding: 40px 0;
+}
+.coast .switches {
+  gap: 6px;
+  margin: 20px 0;
+}
+.coast #planner button {
+  border: 1px solid var(--line-strong);
+  padding: 10px 15px;
+  border-radius: 24px;
+  font-size: 15px;
+  background: var(--bg-alt);
+  color: var(--ink);
+}
+.coast #planner button:is([aria-pressed="true"], [type="submit"]) {
+  background: var(--ink);
+  color: var(--bg);
+}
+.coast #planner form {
+  align-items: end;
+  margin: 24px 0;
+}
+.coast #planner label,
+.coast legend {
+  font-size: 14px;
+  color: var(--ink);
+}
+.coast #planner :is(input:not([type="checkbox"]), select) {
+  display: block;
+  border: 1px solid var(--ink-muted);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 46px;
+  padding: 8px;
+  font-size: 16px;
+  margin-top: 5px;
+  max-width: 100%;
+}
+.coast #planner input::placeholder {
+  color: var(--ink-muted);
+}
+.coast #planner fieldset {
+  border: 0;
+  min-width: 0;
+}
+.coast #planner fieldset label {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px;
+}
+.coast #planner input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--lagoon);
+  vertical-align: middle;
+}
+.coast .save {
+  display: block;
+  margin-top: 20px;
+}
+.coast li {
+  overflow-wrap: anywhere;
+}
+.coast .shortcuts {
+  padding: 32px 0 48px;
+  justify-content: space-between;
+}
+@media (max-width: 850px) {
+  .coast .shore {
+    width: 90%;
+  }
+  .coast .hero,
+  .coast .explore,
+  .coast .live {
+    display: block;
+  }
+  .coast .hero {
+    padding: 28px 0;
+  }
+  .coast h1 {
+    font-size: clamp(58px, 13vw, 86px);
+    margin: 16px 0;
+  }
+  .coast h1 br {
+    display: none;
+  }
+  .coast .call {
+    margin-top: 20px;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .coast .download {
+    padding: 13px 17px;
+  }
+  .coast figure {
+    margin-top: 24px;
+  }
+  .coast figcaption {
+    font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+  .coast .ocean,
+  .coast #planner {
+    padding: 28px 0;
+  }
+  .coast .ocean form {
+    margin-top: 18px;
+    padding: 7px 8px 7px 12px;
+    gap: 7px;
+  }
+  .coast .ocean input {
+    font-size: 16px;
+  }
+  .coast .examples {
+    font-size: 13px;
+    gap: 10px;
+  }
+  .coast .today {
+    padding: 32px 0 8px;
+    gap: 4px;
+  }
+  .coast .live section {
+    margin-top: 28px;
+  }
+  .coast #planner form > label {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+  .coast #planner form > label:first-child,
+  .coast #planner fieldset {
+    flex-basis: 100%;
+  }
+  .coast #planner form :is(input:not([type="checkbox"]), select) {
+    width: 100%;
+  }
+  .coast #planner fieldset label {
+    font-size: 13px;
+    padding: 4px;
+  }
+}
+
+.coast .toolnav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line-strong);
+}
+.coast .toolnav a {
+  color: var(--lagoon);
+  font-size: 16px;
+  font-weight: 600;
+}
+.coast .ocean a:focus-visible {
+  outline-color: var(--gold);
+}
+@media (max-width: 760px) {
+  .coast .toolnav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .coast .toolnav a {
+    font-size: 14px;
+  }
+}

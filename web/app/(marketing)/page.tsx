@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { GuideJsonLd } from "@/components/seo/guide-jsonld";
 import "./campus-home.css";
+import "./coast.css";
+import { CoastHome } from "@/components/coast/home";
 
 const URL = "https://www.lagoonucsb.com/";
 
@@ -71,6 +73,7 @@ export default async function HomePage() {
   return (
     <>
       <GuideJsonLd blocks={blocks} />
+      <CoastHome />
       {/* Trusted first-party homepage markup; all content renders on the server. */}
       <div dangerouslySetInnerHTML={{ __html: body }} />
 

@@ -205,6 +205,8 @@
 
   /* Course-block hues — data, not decoration (mirrors LagoonCourseColor) */
   --color-teal-400:   #5cc0b3;
+  --color-coast-ink: #006860;
+  --color-coast-deep: #03263b;
   --color-coral-400:  #ed9070;
   --color-violet-400: #b099e0;
   --color-kelp-400:   #5cc0b3;
