@@ -28,7 +28,7 @@ export default function PrivacyPage() {
     <div className="article-shell">
       <header className="page-hero">
         <h1>Privacy</h1>
-        <p>For the Lagoon app and lagoonucsb.com. Last updated 21 December 2026.</p>
+        <p>For the Lagoon app and lagoonucsb.com. Last updated 28 December 2026.</p>
       </header>
 
       <article className="article-card">
@@ -68,6 +68,12 @@ export default function PrivacyPage() {
           (and any exchange you organized) from our servers.
         </p>
 
+        <h2>Web planning tools</h2>
+        <p>
+          Your weekly schedule, GPA calculator entries and exam plan stay in this tab unless
+          you choose to save them in this browser. Uncheck the save option to remove the stored copy.
+          Avoid saving on a shared computer. These entries do not sync to Lagoon on iPhone.
+        </p>
         <h2>What this website measures</h2>
         <p>
           <strong>Google Analytics</strong> records pages viewed, how far you scroll, whether you tapped a

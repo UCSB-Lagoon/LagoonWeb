@@ -45,6 +45,10 @@ for (const route of ROUTES) {
       await page.addInitScript((t) => {
         try { localStorage.setItem("theme", t); } catch {}
       }, theme);
+      if (route === "/") {
+        await page.clock.setFixedTime(new Date("2027-01-08T20:00:00Z"));
+        await page.route("**/campus-now.json", r => r.fulfill({ json: {hours:{},weather:null,menus:{}} }));
+      }
       await page.goto(route, { waitUntil: "networkidle" });
       await page.evaluate((t) => {
         document.documentElement.classList.toggle("dark", t === "dark");
